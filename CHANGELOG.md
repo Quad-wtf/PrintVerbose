@@ -1,7 +1,7 @@
 # Changelog
 
 ## [1.1.1] - 1/20/2026
-### Added
+### Fixed
 - Fixed minor spelling mistake in README.md
 
 ## [1.1.0] - 1/20/2026
